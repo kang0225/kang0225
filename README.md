@@ -46,10 +46,12 @@
 <!-- Certifications -->
 <h2 align="center">Certifications</h2>
 
-- [AWS Certified Solutions Architect Associate](https://www.credly.com/badges/91d54f73-5407-4068-b778-e25abf2c6969/public_url)
-- [Certified Kubernetes Administrator](https://www.credly.com/badges/0bf0d226-e313-4289-92e0-578f1e851d48/public_url)
-- [HashiCorp Certified Terraform Associate 004](https://www.credly.com/badges/94399f1a-025b-49f2-a18d-018262fa9d44/public_url)
-- SQL Developer
+<p align="center">
+  • <a href="https://www.credly.com/badges/91d54f73-5407-4068-b778-e25abf2c6969/public_url">AWS Certified Solutions Architect Associate</a><br>
+  • <a href="https://www.credly.com/badges/0bf0d226-e313-4289-92e0-578f1e851d48/public_url">Certified Kubernetes Administrator</a><br>
+  • <a href="https://www.credly.com/badges/94399f1a-025b-49f2-a18d-018262fa9d44/public_url">HashiCorp Certified Terraform Associate 004</a><br>
+  • SQL Developer
+</p>
 
 <br/>
 
