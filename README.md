@@ -7,7 +7,7 @@
 <h1 align="center"> Hi There !</h1>
 
 <p align="center">
-  Hello! I am Minjong Kang, an aspiring DevOps/Backend engineer!  
+  Hello! I am Minjong Kang, an aspiring DevOps/Security engineer!  
   
 </p><br><br>
 
