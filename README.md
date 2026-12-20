@@ -44,48 +44,13 @@
 </div><br><br><br>
 
 <!-- Certifications -->
-<h2 align="center"> Certifications </h2>
+<h2 align="center">Certifications</h2>
 
-<table align="center" width="750">
-  <tr align="center">
-    <td width="250">
-      <a href="https://www.credly.com/badges/91d54f73-5407-4068-b778-e25abf2c6969/public_url">
-        <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150"/>
-      </a>
-    </td>
-    <td width="250">
-      <a href="https://www.credly.com/badges/0bf0d226-e313-4289-92e0-578f1e851d48/public_url">
-        <img src="https://images.credly.com/size/680x680/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="150"/>
-      </a>
-    </td>
-    <td width="250">
-      <a href="https://www.credly.com/badges/94399f1a-025b-49f2-a18d-018262fa9d44/public_url">
-        <img src="https://images.credly.com/size/340x340/images/0dc62494-dc94-469a-83af-e35309f27356/blob" width="150"/>
-      </a>
-    </td>
-  </tr>
+- [AWS Certified Solutions Architect Associate](https://www.credly.com/badges/91d54f73-5407-4068-b778-e25abf2c6969/public_url)
+- [Certified Kubernetes Administrator](https://www.credly.com/badges/0bf0d226-e313-4289-92e0-578f1e851d48/public_url)
+- [HashiCorp Certified Terraform Associate 004](https://www.credly.com/badges/94399f1a-025b-49f2-a18d-018262fa9d44/public_url)
+- SQL Developer
 
-  <tr align="center">
-    <td width="250"><b>AWS Certified Solutions Architect Associate</b></td>
-    <td width="250"><b>Certified Kubernetes Administrator</b></td>
-    <td width="250"><b>HashiCorp Certified Terraform Associate 004</b></td>
-  </tr>
-
-  <tr align="center">
-    <td width="250">
-      <a href="https://www.credly.com/badges/91d54f73-5407-4068-b778-e25abf2c6969/public_url">Verify Credential</a>
-    </td>
-    <td width="250">
-      <a href="https://www.credly.com/badges/0bf0d226-e313-4289-92e0-578f1e851d48/public_url">Verify Credential</a>
-    </td>
-    <td width="250">
-      <a href="https://www.credly.com/badges/94399f1a-025b-49f2-a18d-018262fa9d44/public_url">Verify Credential</a>
-    </td>
-  </tr>
-</table>  
-<p align="center"><br>
-• SQL Developer
-</p>  
 <br/>
 
 <!-- Contact -->
