@@ -47,11 +47,11 @@
   </tr>
   <tr>
     <td align="center" width="110"><strong>Tech Stack</strong></td>
-    <td align="center" width="310">Next.js · FastAPI · AWS · Terraform</td>
+    <td align="center" width="310">FastAPI · AWS · Terraform<br>Datadog · CodeDeploy</td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://study-room.click/">study-room.click</a> (offline) ·
+      <a href="https://study-room.click/">https://study-room.click/</a> (offline) ·
       <a href="https://github.com/kang0225/focus-tracking-platform">Repository</a>
     </td>
   </tr>
@@ -66,7 +66,7 @@
   </tr>
   <tr>
     <td align="center"><strong>Tech Stack</strong></td>
-    <td align="center">Go · Kubernetes · client-go · kubectl</td>
+    <td align="center">Go · Kubernetes</td>
   </tr>
   <tr>
     <td colspan="2" align="center">
