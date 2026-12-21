@@ -44,7 +44,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/drainsim-project/kube-drainsim">
-        <img src="./assets/projects/kube-drainsim.jpg" width="300" alt="kubectl drainsim" />
+        <img src="./assets/projects/kube-drainsim-dark.jpg" width="300" alt="kubectl drainsim" />
       </a>
     </td>
   </tr>
