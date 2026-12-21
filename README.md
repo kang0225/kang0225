@@ -53,8 +53,8 @@
   </tr>
   <tr>
     <td></td>
-    <td align="center" width="110" height="32" valign="middle"><strong>Tech Stack</strong></td>
-    <td align="center" width="310" height="32" valign="middle" nowrap>FastAPI · AWS · Terraform</td>
+    <td align="center" width="110" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px;"><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px; white-space: nowrap;">FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
     <td rowspan="2" align="center" valign="middle">
@@ -73,8 +73,8 @@
   </tr>
   <tr>
     <td></td>
-    <td align="center" width="110" height="32" valign="middle"><strong>Tech Stack</strong></td>
-    <td align="center" width="310" height="32" valign="middle" nowrap>Go · Kubernetes</td>
+    <td align="center" width="110" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px;"><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px; white-space: nowrap;">Go · Kubernetes</td>
   </tr>
 </table>
 
