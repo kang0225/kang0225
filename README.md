@@ -11,6 +11,14 @@
   
 </p><br><br>
 
+<p align="center">I share what I learn while exploring algorithms and finding better ways to solve problems.</p>
+
+<div align="center">
+
+[Visit my blog](https://devops-game.tistory.com/)
+
+</div><br><br>
+
 <!-- Tech stack -->
 <h2 align="center">Tools I program with</h2>
 <p align="center">
@@ -24,24 +32,8 @@
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
 </p><br><br>
 
-<!-- My lab -->
-<h2 align="center">My Lab</h2>
-
-<p align="center">1. 더 좋은 알고리즘을 만들기 위해 스스로 공부하며 지식을 쌓는 공간입니다.</p>
-
-<div align="center">
-
-[바로가기](https://devops-game.tistory.com/)
-
-</div><br><br><br>
-
-<p align="center">2. 스스로 알고리즘 공부를 위해 문제를 풀이하는 공간입니다.</p>
-
-<div align="center">
-  
-[바로가기](https://github.com/kang0225/Algorithm-problem-solving-thought-process)
-
-</div><br><br><br>
+<!-- Projects -->
+<h2 align="center">Projects</h2><br><br><br>
 
 <!-- Certifications -->
 <h2 align="center">Certifications</h2>
