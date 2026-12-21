@@ -11,11 +11,11 @@
   
 </p><br><br>
 
-<p align="center">I share what I learn while exploring algorithms and finding better ways to solve problems.</p>
+<p align="center">알고리즘을 탐구하고 더 나은 문제 해결 방법을 찾아가며 배운 내용을 공유합니다.</p>
 
 <div align="center">
 
-[Visit my blog](https://devops-game.tistory.com/)
+[바로가기](https://devops-game.tistory.com/)
 
 </div><br><br>
 
