@@ -52,8 +52,8 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="110" height="28" valign="middle" nowrap><strong>Tech Stack</strong></td>
-    <td align="center" width="310" height="28" valign="middle" nowrap>FastAPI · AWS · Terraform</td>
+    <td align="center" width="130" height="28" valign="middle"><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="28" valign="middle">FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
     <td rowspan="3" align="center" valign="middle">
@@ -71,8 +71,8 @@
     </td>
   </tr>
   <tr>
-    <td align="center" height="28" valign="middle" nowrap><strong>Tech Stack</strong></td>
-    <td align="center" height="28" valign="middle" nowrap>Go · Kubernetes</td>
+    <td align="center" width="130" height="28" valign="middle"><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="28" valign="middle">Go · Kubernetes</td>
   </tr>
 </table>
 
