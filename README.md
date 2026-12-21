@@ -37,7 +37,7 @@
 
 <table align="center">
   <tr>
-    <td rowspan="3" align="center" valign="middle">
+    <td rowspan="2" align="center" valign="middle">
       <a href="https://github.com/kang0225/focus-tracking-platform">
         <img src="./assets/projects/focus-tracking-platform.jpg" width="200" alt="PULSTUDY" />
       </a><br>
@@ -52,10 +52,12 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><strong>Tech Stack:</strong> FastAPI · AWS · Terraform</td>
+    <td></td>
+    <td align="center" width="110" height="32" valign="middle"><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="32" valign="middle" nowrap>FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
-    <td rowspan="3" align="center" valign="middle">
+    <td rowspan="2" align="center" valign="middle">
       <a href="https://github.com/drainsim-project/kube-drainsim">
         <img src="./assets/projects/kube-drainsim-dark.jpg" width="200" alt="kubectl drainsim" />
       </a><br>
@@ -70,7 +72,9 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><strong>Tech Stack:</strong> Go · Kubernetes</td>
+    <td></td>
+    <td align="center" width="110" height="32" valign="middle"><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="32" valign="middle" nowrap>Go · Kubernetes</td>
   </tr>
 </table>
 
