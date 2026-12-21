@@ -46,14 +46,14 @@
     <td colspan="2" align="center">AI 기반 집중도 분석 플랫폼</td>
   </tr>
   <tr>
-    <td align="center" width="110"><strong>Tech Stack</strong></td>
-    <td align="center" width="310">FastAPI · AWS · Terraform<br>Datadog · CodeDeploy</td>
-  </tr>
-  <tr>
     <td colspan="2" align="center">
       <a href="https://study-room.click/">https://study-room.click/</a> (offline) ·
       <a href="https://github.com/kang0225/focus-tracking-platform">Repository</a>
     </td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><strong>Tech Stack</strong></td>
+    <td align="center" width="310">FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
     <td rowspan="3" align="center" valign="middle">
@@ -65,14 +65,14 @@
     <td colspan="2" align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
   </tr>
   <tr>
-    <td align="center"><strong>Tech Stack</strong></td>
-    <td align="center">Go · Kubernetes</td>
-  </tr>
-  <tr>
     <td colspan="2" align="center">
       <a href="https://github.com/drainsim-project/kube-drainsim/blob/main/docs/design.md">Design docs</a> ·
       <a href="https://github.com/drainsim-project/kube-drainsim">Repository</a>
     </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Tech Stack</strong></td>
+    <td align="center">Go · Kubernetes</td>
   </tr>
 </table>
 
