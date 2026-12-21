@@ -3,17 +3,8 @@
   <img src="./assets/header.svg" width="100%" alt="Minjong's Github" />
 </div>
 
-<p align="center">
-  <a href="#user-content-about">About</a> &nbsp;·&nbsp;
-  <a href="#user-content-tools-i-program-with">Tools</a> &nbsp;·&nbsp;
-  <a href="#user-content-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#user-content-certifications">Certifications</a> &nbsp;·&nbsp;
-  <a href="#user-content-contact">Contact</a> &nbsp;·&nbsp;
-  <a href="#user-content-contribute">Contribute</a>
-</p>
-
 <!-- Personal introduction and greeting -->
-<h1 align="center"> Hi There !<a id="about" href="#user-content-about" title="About 섹션 링크"><img src="./assets/link.svg" alt="" /></a></h1>
+<h1 align="center"> Hi There !</h1>
 
 <p align="center">
   Hello! I am Minjong Kang, an aspiring DevOps/Security engineer!  
@@ -29,7 +20,7 @@
 </div><br><br>
 
 <!-- Tech stack -->
-<h2 align="center">Tools I program with<a href="#user-content-tools-i-program-with" title="Tools 섹션 링크"><img src="./assets/link.svg" alt="" /></a></h2>
+<h2 align="center">Tools I program with</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS">
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
@@ -42,7 +33,7 @@
 </p><br><br>
 
 <!-- Projects -->
-<h2 align="center">Projects<a href="#user-content-projects" title="Projects 섹션 링크"><img src="./assets/link.svg" alt="" /></a></h2>
+<h2 align="center">Projects</h2>
 
 <table align="center">
   <tr>
@@ -80,7 +71,7 @@
 <br><br>
 
 <!-- Certifications -->
-<h2 align="center">Certifications<a href="#user-content-certifications" title="Certifications 섹션 링크"><img src="./assets/link.svg" alt="" /></a></h2>
+<h2 align="center">Certifications</h2>
 
 <p align="center">
   • <a href="https://www.credly.com/badges/91d54f73-5407-4068-b778-e25abf2c6969/public_url">AWS Certified Solutions Architect Associate</a><br>
@@ -92,7 +83,7 @@
 <br/>
 
 <!-- Contact -->
-<h2 align="center">Contact<a href="#user-content-contact" title="Contact 섹션 링크"><img src="./assets/link.svg" alt="" /></a></h2>
+<h2 align="center">Contact</h2>
 
 <p align="center">
   <a href="mailto:kjskkdkmj@gmail.com">
@@ -107,7 +98,7 @@
 </p><br><br>
 
 <!-- Contribution -->
-<h2 align="center">Contribute<a href="#user-content-contribute" title="Contribute 섹션 링크"><img src="./assets/link.svg" alt="" /></a></h2>
+<h2 align="center">Contribute</h2>
 
 <p align="center">
   If you would like to contribute to this project or have any questions, <strong>please feel free to contact me!</strong>
