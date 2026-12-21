@@ -39,15 +39,31 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/kang0225/focus-tracking-platform">
-        <img src="./assets/projects/focus-tracking-platform.jpg" width="300" alt="PULSTUDY" /><br>
-        <strong>focus-tracking-platform</strong>
+        <img src="./assets/projects/focus-tracking-platform.jpg" width="300" alt="PULSTUDY" />
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/drainsim-project/kube-drainsim">
-        <img src="./assets/projects/kube-drainsim.jpg" width="300" alt="kubectl drainsim" /><br>
-        <strong>kube-drainsim</strong>
+        <img src="./assets/projects/kube-drainsim.jpg" width="300" alt="kubectl drainsim" />
       </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>focus-tracking-platform</strong></td>
+    <td align="center"><strong>kube-drainsim</strong></td>
+  </tr>
+  <tr>
+    <td align="center">Tracks focus in real time as you study</td>
+    <td align="center">Flags PDBs that could block a node drain</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://study-room.click/">study-room.click</a> (offline) ·
+      <a href="https://github.com/kang0225/focus-tracking-platform">Repository</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/drainsim-project/kube-drainsim/blob/main/docs/design.md">Design docs</a> ·
+      <a href="https://github.com/drainsim-project/kube-drainsim">Repository</a>
     </td>
   </tr>
 </table>
