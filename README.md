@@ -37,7 +37,7 @@
 
 <table align="center">
   <tr>
-    <td rowspan="2" align="center" valign="middle">
+    <td rowspan="3" align="center" valign="middle">
       <a href="https://github.com/kang0225/focus-tracking-platform">
         <img src="./assets/projects/focus-tracking-platform.jpg" width="200" alt="PULSTUDY" />
       </a><br>
@@ -52,12 +52,11 @@
     </td>
   </tr>
   <tr>
-    <td></td>
-    <td align="center" width="110" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px;"><strong>Tech Stack</strong></td>
-    <td align="center" width="310" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px; white-space: nowrap;">FastAPI · AWS · Terraform</td>
+    <td align="center" width="110" height="28" valign="middle" nowrap><strong>Tech Stack</strong></td>
+    <td align="center" width="310" height="28" valign="middle" nowrap>FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
-    <td rowspan="2" align="center" valign="middle">
+    <td rowspan="3" align="center" valign="middle">
       <a href="https://github.com/drainsim-project/kube-drainsim">
         <img src="./assets/projects/kube-drainsim-dark.jpg" width="200" alt="kubectl drainsim" />
       </a><br>
@@ -72,9 +71,8 @@
     </td>
   </tr>
   <tr>
-    <td></td>
-    <td align="center" width="110" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px;"><strong>Tech Stack</strong></td>
-    <td align="center" width="310" height="28" valign="middle" style="height: 28px; padding: 0 8px; line-height: 20px; white-space: nowrap;">Go · Kubernetes</td>
+    <td align="center" height="28" valign="middle" nowrap><strong>Tech Stack</strong></td>
+    <td align="center" height="28" valign="middle" nowrap>Go · Kubernetes</td>
   </tr>
 </table>
 
