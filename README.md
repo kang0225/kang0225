@@ -49,12 +49,12 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>focus-tracking-platform</strong></td>
-    <td align="center"><strong>kube-drainsim</strong></td>
+    <td align="center"><strong>Pulstudy</strong></td>
+    <td align="center"><strong>Kubernetes Drain 진단 도구</strong></td>
   </tr>
   <tr>
-    <td align="center">Tracks focus in real time as you study</td>
-    <td align="center">Flags PDBs that could block a node drain</td>
+    <td align="center">AI 기반 집중도 분석 플랫폼</td>
+    <td align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
   </tr>
   <tr>
     <td align="center">
