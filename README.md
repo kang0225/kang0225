@@ -43,23 +43,17 @@
       </a><br>
       <strong>Pulstudy (펄스터디)</strong>
     </td>
-    <td align="center" width="440">AI 기반 집중도 분석 플랫폼</td>
+    <td colspan="2" align="center">AI 기반 집중도 분석 플랫폼</td>
   </tr>
   <tr>
-    <td align="center" width="440">
+    <td colspan="2" align="center">
       <a href="https://study-room.click/">https://study-room.click/</a> (offline) ·
       <a href="https://github.com/kang0225/focus-tracking-platform">Repository</a>
     </td>
   </tr>
   <tr>
-    <td align="center" height="1">
-      <table align="center">
-        <tr>
-          <td align="center" width="106"><strong>Tech&nbsp;Stack</strong></td>
-          <td align="center" width="204">FastAPI · AWS · Terraform</td>
-        </tr>
-      </table>
-    </td>
+    <td align="center" width="110" height="28" valign="middle"><strong>Tech&nbsp;Stack</strong></td>
+    <td align="center" width="260" height="28" valign="middle">FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
     <td rowspan="3" align="center" valign="middle">
@@ -68,23 +62,17 @@
       </a><br>
       <strong>Kubernetes Drain 진단 도구</strong>
     </td>
-    <td align="center" width="440">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
+    <td colspan="2" align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
   </tr>
   <tr>
-    <td align="center" width="440">
+    <td colspan="2" align="center">
       <a href="https://github.com/drainsim-project/kube-drainsim/blob/main/docs/design.md">Design docs</a> ·
       <a href="https://github.com/drainsim-project/kube-drainsim">Repository</a>
     </td>
   </tr>
   <tr>
-    <td align="center" height="1">
-      <table align="center">
-        <tr>
-          <td align="center" width="106"><strong>Tech&nbsp;Stack</strong></td>
-          <td align="center" width="204">Go · Kubernetes</td>
-        </tr>
-      </table>
-    </td>
+    <td align="center" width="110" height="28" valign="middle"><strong>Tech&nbsp;Stack</strong></td>
+    <td align="center" width="260" height="28" valign="middle">Go · Kubernetes</td>
   </tr>
 </table>
 
