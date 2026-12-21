@@ -46,30 +46,39 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
+    <td rowspan="3" align="center" valign="middle">
       <a href="https://github.com/kang0225/focus-tracking-platform">
-        <img src="./assets/projects/focus-tracking-platform.jpg" width="300" alt="PULSTUDY" />
+        <img src="./assets/projects/focus-tracking-platform.jpg" width="200" alt="PULSTUDY" />
       </a>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/drainsim-project/kube-drainsim">
-        <img src="./assets/projects/kube-drainsim-dark.jpg" width="300" alt="kubectl drainsim" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Pulstudy</strong></td>
-    <td align="center"><strong>Kubernetes Drain 진단 도구</strong></td>
+    <td align="center" width="420"><strong>Pulstudy</strong></td>
   </tr>
   <tr>
     <td align="center">AI 기반 집중도 분석 플랫폼</td>
-    <td align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://study-room.click/">study-room.click</a> (offline) ·
       <a href="https://github.com/kang0225/focus-tracking-platform">Repository</a>
     </td>
+  </tr>
+</table>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td rowspan="3" align="center" valign="middle">
+      <a href="https://github.com/drainsim-project/kube-drainsim">
+        <img src="./assets/projects/kube-drainsim-dark.jpg" width="200" alt="kubectl drainsim" />
+      </a>
+    </td>
+    <td align="center" width="420"><strong>Kubernetes Drain 진단 도구</strong></td>
+  </tr>
+  <tr>
+    <td align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
+  </tr>
+  <tr>
     <td align="center">
       <a href="https://github.com/drainsim-project/kube-drainsim/blob/main/docs/design.md">Design docs</a> ·
       <a href="https://github.com/drainsim-project/kube-drainsim">Repository</a>
