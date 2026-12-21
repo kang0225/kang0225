@@ -33,7 +33,26 @@
 </p><br><br>
 
 <!-- Projects -->
-<h2 align="center">Projects</h2><br><br><br>
+<h2 align="center">Projects</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/kang0225/focus-tracking-platform">
+        <img src="./assets/projects/focus-tracking-platform.jpg" width="300" alt="PULSTUDY" /><br>
+        <strong>focus-tracking-platform</strong>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/drainsim-project/kube-drainsim">
+        <img src="./assets/projects/kube-drainsim.jpg" width="300" alt="kubectl drainsim" /><br>
+        <strong>kube-drainsim</strong>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br><br>
 
 <!-- Certifications -->
 <h2 align="center">Certifications</h2>
