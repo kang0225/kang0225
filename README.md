@@ -7,11 +7,8 @@
 <h1 align="center"> Hi There !</h1>
 
 <p align="center">
-  Hello! I am Minjong Kang, an aspiring DevOps/Security engineer!  
-  
-</p><br><br>
-
-<p align="center">알고리즘을 탐구하고 더 나은 문제 해결 방법을 찾아가며 배운 내용을 공유합니다.</p>
+  Hello! I am Minjong Kang, an aspiring DevOps/Security engineer!
+</p>
 
 <div align="center">
 
