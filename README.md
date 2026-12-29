@@ -41,47 +41,47 @@
   <tr>
     <td rowspan="3" width="400" align="center" valign="middle">
       <a href="https://github.com/kang0225/focus-tracking-platform">
-        <img src="./assets/projects/focus-tracking-platform.jpg" width="160" alt="PULSTUDY" />
+        <img src="./assets/projects/focus-tracking-platform.jpg" width="144" alt="PULSTUDY" />
       </a><br>
       <strong>Pulstudy (펄스터디)</strong>
     </td>
-    <td colspan="2" height="80" align="center">AI 기반 집중도 분석 플랫폼</td>
+    <td colspan="2" height="72" align="center">AI 기반 집중도 분석 플랫폼</td>
   </tr>
   <tr>
-    <td colspan="2" height="80" align="center">
+    <td colspan="2" height="72" align="center">
       <a href="https://study-room.click/">https://study-room.click/</a> (offline) ·
       <a href="https://github.com/kang0225/focus-tracking-platform">Repository</a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="180" height="80" valign="middle"><strong>Tech Stack</strong></td>
-    <td align="center" width="620" height="80" valign="middle">FastAPI · AWS · Terraform</td>
+    <td align="center" width="180" height="72" valign="middle"><strong>Tech Stack</strong></td>
+    <td align="center" width="620" height="72" valign="middle">FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
     <td rowspan="3" width="400" align="center" valign="middle">
       <a href="https://github.com/drainsim-project/kube-drainsim">
-        <img src="./assets/projects/kube-drainsim-dark.jpg" width="160" alt="kubectl drainsim" />
+        <img src="./assets/projects/kube-drainsim-dark.jpg" width="144" alt="kubectl drainsim" />
       </a><br>
       <strong>Kubernetes Drain 진단 도구</strong>
     </td>
-    <td colspan="2" height="80" align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
+    <td colspan="2" height="72" align="center">노드 Drain을 위한 Pod Evictable 진단 시뮬레이터</td>
   </tr>
   <tr>
-    <td colspan="2" height="80" align="center">
+    <td colspan="2" height="72" align="center">
       <a href="https://github.com/drainsim-project/kube-drainsim/blob/main/docs/design.md">Design docs</a> ·
       <a href="https://github.com/drainsim-project/kube-drainsim">Repository</a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="180" height="80" valign="middle"><strong>Tech Stack</strong></td>
-    <td align="center" width="620" height="80" valign="middle">Go · Kubernetes</td>
+    <td align="center" width="180" height="72" valign="middle"><strong>Tech Stack</strong></td>
+    <td align="center" width="620" height="72" valign="middle">Go · Kubernetes</td>
   </tr>
 </table>
 
 <p align="center">
   <picture>
     <source media="(max-width: 570px)" srcset="./assets/macos/rings-mobile.svg">
-    <img src="./assets/macos/rings.svg" width="598" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
+    <img src="./assets/macos/rings.svg" width="552" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
   </picture>
 </p>
 
