@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 390 568" width="390" height="568" role="img" aria-label="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',Helvetica,Arial,sans-serif" style="font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 378" width="360" height="378" role="img" aria-label="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',Helvetica,Arial,sans-serif" style="font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased">
 <title>@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.</title><desc>Rings show active months in January–December 2026. Commits 12/12, PRs 10/12, issues 7/12, PR reviews 2/12.</desc>
 <defs>
-<clipPath id="rings-mobile-window"><rect x="0" y="0" width="390" height="568" rx="21"/></clipPath>
+<clipPath id="rings-mobile-window"><rect x="0" y="0" width="360" height="378" rx="14"/></clipPath>
 <linearGradient id="rings-mobile-bg" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0.0000" stop-color="#141416" stop-opacity="1"/><stop offset="1.0000" stop-color="#0d0d0f" stop-opacity="1"/></linearGradient>
 <linearGradient id="rings-mobile-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0000" stop-color="#2c2d30" stop-opacity="1"/><stop offset="1.0000" stop-color="#252629" stop-opacity="1"/></linearGradient>
 <linearGradient id="rings-mobile-p0" x1="0.16" y1="0.9" x2="0.84" y2="0.08"><stop offset="0.0000" stop-color="#fc164f" stop-opacity="1"/><stop offset="0.5000" stop-color="#ff0454" stop-opacity="1"/><stop offset="1.0000" stop-color="#ff356b" stop-opacity="1"/></linearGradient>
@@ -15,19 +15,19 @@
 <radialGradient id="rings-mobile-high3" cx="0.65" cy="0.25" r="0.8"><stop offset="0.0000" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
 </defs>
 <g clip-path="url(#rings-mobile-window)">
-<rect x="0" y="0" width="390" height="568" rx="0" fill="url(#rings-mobile-bg)" opacity="1" />
-<rect x="0" y="0" width="390" height="44" rx="0" fill="url(#rings-mobile-bar)" opacity="1" />
-<path d="M0 43.5L390 43.5" fill="none" stroke="#050509" stroke-width="1" opacity="0.7" />
-<path d="M0 44.5L390 44.5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.06" />
-<circle cx="20" cy="22" r="5.8" fill="#ff6059" opacity="1" stroke="#000" stroke-width="0.8" stroke-opacity="0.13"/>
-<path d="M15.824 19.97q4.35 -4.93 8.352 0" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.27" />
-<circle cx="38.5" cy="22" r="5.8" fill="#ffbd44" opacity="1" stroke="#000" stroke-width="0.8" stroke-opacity="0.13"/>
-<path d="M34.324 19.97q4.35 -4.93 8.352 0" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.27" />
-<circle cx="57" cy="22" r="5.8" fill="#29c941" opacity="1" stroke="#000" stroke-width="0.8" stroke-opacity="0.13"/>
-<path d="M52.824 19.97q4.35 -4.93 8.352 0" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.27" />
-<path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" fill="#ececf0" stroke="none" stroke-width="1" opacity="1" transform="translate(119 13) scale(0.75000)"/>
-<text x="209" y="27" font-size="15" fill="#ececf0" font-weight="620" text-anchor="middle" letter-spacing="-0.35" opacity="1" >GitHub Activity</text>
-<g transform="translate(195 181) scale(0.9)">
+<rect x="0" y="0" width="360" height="378" rx="0" fill="url(#rings-mobile-bg)" opacity="1" />
+<rect x="0" y="0" width="360" height="30" rx="0" fill="url(#rings-mobile-bar)" opacity="1" />
+<path d="M0 29.5L360 29.5" fill="none" stroke="#050509" stroke-width="1" opacity="0.7" />
+<path d="M0 30.5L360 30.5" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.06" />
+<circle cx="16" cy="15" r="4.75" fill="#ff6059" opacity="1" stroke="#000" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M12.58 13.3375q3.5625 -4.0375 6.84 0" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.27" />
+<circle cx="31" cy="15" r="4.75" fill="#ffbd44" opacity="1" stroke="#000" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M27.58 13.3375q3.5625 -4.0375 6.84 0" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.27" />
+<circle cx="46" cy="15" r="4.75" fill="#29c941" opacity="1" stroke="#000" stroke-width="0.8" stroke-opacity="0.13"/>
+<path d="M42.58 13.3375q3.5625 -4.0375 6.84 0" fill="none" stroke="#fff" stroke-width="0.7" opacity="0.27" />
+<path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" fill="#ececf0" stroke="none" stroke-width="1" opacity="1" transform="translate(119.5 7.5) scale(0.62500)"/>
+<text x="190" y="19.4" font-size="13" fill="#ececf0" font-weight="620" text-anchor="middle" letter-spacing="-0.35" opacity="1" >GitHub Activity</text>
+<g transform="translate(180 105) scale(0.46)">
 <circle cx="0" cy="0" r="125" fill="none" opacity="1" stroke="#fc164f" stroke-width="27.6" stroke-opacity="0.19"/>
 <circle cx="0" cy="0" r="125" fill="none" opacity="1" stroke="url(#rings-mobile-p0)" stroke-width="27.6" stroke-opacity="1"/>
 <path d="M-101.127 73.473A125 125 0 0 1 -6.542 -124.829" fill="none" stroke="url(#rings-mobile-shine)" stroke-width="27.6" opacity="1" />
@@ -60,36 +60,31 @@
 </g>
 <path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" fill="#f4f4f5" stroke="none" stroke-width="1" opacity="0.96" transform="translate(-12 -12) scale(1.00000)"/>
 </g>
-<text x="22" y="330" font-size="13" fill="#a1a1aa" font-weight="520" text-anchor="start" letter-spacing="-0.17" opacity="1" >Activity</text>
-<text x="243" y="330" font-size="13" fill="#a1a1aa" font-weight="520" text-anchor="end" letter-spacing="-0.17" opacity="1" >Total</text>
-<text x="368" y="330" font-size="13" fill="#a1a1aa" font-weight="520" text-anchor="end" letter-spacing="-0.17" opacity="1" >Active months</text>
-<g opacity="1" transform="translate(22.5 352.5) scale(0.79167)" style="color:#ff356b" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.6 12H7m10 0h5.4"/><circle cx="12" cy="12" r="5.3"/></g>
-<text x="51" y="367.5" font-size="16" fill="#f7f7fa" font-weight="550" text-anchor="start" letter-spacing="-0.45" opacity="1" >Commits</text>
-<text x="243" y="369" font-size="22" fill="#ff356b" font-weight="670" text-anchor="end" letter-spacing="-0.7" opacity="1" >372</text>
-<text x="334" y="368" font-size="17" fill="#f3f3f6" font-weight="620" text-anchor="end" letter-spacing="-0.4" opacity="1" >12</text>
-<text x="368" y="368" font-size="15" fill="#9a9aa4" font-weight="500" text-anchor="end" letter-spacing="-0.15" opacity="1" >/ 12</text>
-<path d="M51 383L368 383" fill="none" stroke="#fff" stroke-width="1" opacity="0.095" />
-<g opacity="1" transform="translate(22.5 394.5) scale(0.79167)" style="color:#c3ff08" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7v10M19 17V9a4.5 4.5 0 0 0-4.5-4.5H12M15 1.5l-3 3 3 3"/><circle cx="5.5" cy="4.5" r="2.6"/><circle cx="5.5" cy="19.5" r="2.6"/><circle cx="19" cy="19.5" r="2.6"/></g>
-<text x="51" y="409.5" font-size="16" fill="#f7f7fa" font-weight="550" text-anchor="start" letter-spacing="-0.45" opacity="1" >Pull requests</text>
-<text x="243" y="411" font-size="22" fill="#c3ff08" font-weight="670" text-anchor="end" letter-spacing="-0.7" opacity="1" >165</text>
-<text x="334" y="410" font-size="17" fill="#f3f3f6" font-weight="620" text-anchor="end" letter-spacing="-0.4" opacity="1" >10</text>
-<text x="368" y="410" font-size="15" fill="#9a9aa4" font-weight="500" text-anchor="end" letter-spacing="-0.15" opacity="1" >/ 12</text>
-<path d="M51 425L368 425" fill="none" stroke="#fff" stroke-width="1" opacity="0.095" />
-<g opacity="1" transform="translate(22.5 436.5) scale(0.79167)" style="color:#38f5ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/></g>
-<text x="51" y="451.5" font-size="16" fill="#f7f7fa" font-weight="550" text-anchor="start" letter-spacing="-0.45" opacity="1" >Issues</text>
-<text x="243" y="453" font-size="22" fill="#38f5ff" font-weight="670" text-anchor="end" letter-spacing="-0.7" opacity="1" >40</text>
-<text x="334" y="452" font-size="17" fill="#f3f3f6" font-weight="620" text-anchor="end" letter-spacing="-0.4" opacity="1" >7</text>
-<text x="368" y="452" font-size="15" fill="#9a9aa4" font-weight="500" text-anchor="end" letter-spacing="-0.15" opacity="1" >/ 12</text>
-<path d="M51 467L368 467" fill="none" stroke="#fff" stroke-width="1" opacity="0.095" />
-<g opacity="1" transform="translate(22.5 478.5) scale(0.79167)" style="color:#c0a0ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3.5h15A2.5 2.5 0 0 1 22 6v9a2.5 2.5 0 0 1-2.5 2.5h-9L5 21.2v-3.7h-.5A2.5 2.5 0 0 1 2 15V6a2.5 2.5 0 0 1 2.5-2.5Z"/><path d="m8 10.5 2.6 2.6L16 7.8"/></g>
-<text x="51" y="493.5" font-size="16" fill="#f7f7fa" font-weight="550" text-anchor="start" letter-spacing="-0.45" opacity="1" >PR reviews</text>
-<text x="243" y="495" font-size="22" fill="#c0a0ff" font-weight="670" text-anchor="end" letter-spacing="-0.7" opacity="1" >14</text>
-<text x="334" y="494" font-size="17" fill="#f3f3f6" font-weight="620" text-anchor="end" letter-spacing="-0.4" opacity="1" >2</text>
-<text x="368" y="494" font-size="15" fill="#9a9aa4" font-weight="500" text-anchor="end" letter-spacing="-0.15" opacity="1" >/ 12</text>
-<g opacity="1" transform="translate(22 513) scale(0.75000)" style="color:#bd97ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M6 7c0 6 5.2 9.5 10 9.5"/><circle cx="6" cy="4.7" r="2.6"/><circle cx="6" cy="19.3" r="2.6"/><circle cx="18.5" cy="16.5" r="2.6"/></g>
-<text x="51" y="527" font-size="14" fill="#c8c8ce" font-weight="500" text-anchor="start" letter-spacing="-0.14" opacity="1" >157 of 165 PRs merged</text>
-<text x="368" y="527" font-size="15" fill="#c8aaff" font-weight="650" text-anchor="end" letter-spacing="0" opacity="1" >95.2%</text>
-<text x="195" y="555" font-size="12" fill="#aaaab1" font-weight="480" text-anchor="middle" letter-spacing="0" opacity="1" >2025.12.31 – 2026.12.30</text>
+<text x="85" y="193" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Activity</text>
+<text x="189" y="193" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Total</text>
+<text x="292" y="193" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Active months</text>
+<g opacity="1" transform="translate(17 211) scale(0.66667)" style="color:#ff356b" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.6 12H7m10 0h5.4"/><circle cx="12" cy="12" r="5.3"/></g>
+<text x="85" y="224" font-size="14.5" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >Commits</text>
+<text x="189" y="225" font-size="17.5" fill="#ff356b" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >372</text>
+<text x="292" y="224" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">12<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<path d="M17 234.5L343 234.5" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
+<g opacity="1" transform="translate(17 242) scale(0.66667)" style="color:#c3ff08" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7v10M19 17V9a4.5 4.5 0 0 0-4.5-4.5H12M15 1.5l-3 3 3 3"/><circle cx="5.5" cy="4.5" r="2.6"/><circle cx="5.5" cy="19.5" r="2.6"/><circle cx="19" cy="19.5" r="2.6"/></g>
+<text x="85" y="255" font-size="14.5" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >Pull requests</text>
+<text x="189" y="256" font-size="17.5" fill="#c3ff08" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >165</text>
+<text x="292" y="255" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">10<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<path d="M17 265.5L343 265.5" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
+<g opacity="1" transform="translate(17 273) scale(0.66667)" style="color:#38f5ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/></g>
+<text x="85" y="286" font-size="14.5" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >Issues</text>
+<text x="189" y="287" font-size="17.5" fill="#38f5ff" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >40</text>
+<text x="292" y="286" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">7<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<path d="M17 296.5L343 296.5" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
+<g opacity="1" transform="translate(17 304) scale(0.66667)" style="color:#c0a0ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3.5h15A2.5 2.5 0 0 1 22 6v9a2.5 2.5 0 0 1-2.5 2.5h-9L5 21.2v-3.7h-.5A2.5 2.5 0 0 1 2 15V6a2.5 2.5 0 0 1 2.5-2.5Z"/><path d="m8 10.5 2.6 2.6L16 7.8"/></g>
+<text x="85" y="317" font-size="14.5" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >PR reviews</text>
+<text x="189" y="318" font-size="17.5" fill="#c0a0ff" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >14</text>
+<text x="292" y="317" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">2<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<g opacity="1" transform="translate(58 333) scale(0.66667)" style="color:#bd97ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M6 7c0 6 5.2 9.5 10 9.5"/><circle cx="6" cy="4.7" r="2.6"/><circle cx="6" cy="19.3" r="2.6"/><circle cx="18.5" cy="16.5" r="2.6"/></g>
+<text x="190.0" y="345.5" fill="#c8c8ce" font-size="13" font-weight="520" text-anchor="middle">157 of 165 PRs merged<tspan dx="12" fill="#c8aaff" font-size="14" font-weight="660">95.2%</tspan></text>
+<text x="180" y="368" font-size="12" fill="#aaaab1" font-weight="480" text-anchor="middle" letter-spacing="0" opacity="1" >2025.12.31 – 2026.12.30</text>
 </g>
-<rect x="0.8" y="0.8" width="388.4" height="566.4" rx="20.2" fill="none" opacity="1" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.16"/>
+<rect x="0.8" y="0.8" width="358.4" height="376.4" rx="13.2" fill="none" opacity="1" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.16"/>
 </svg>

@@ -35,6 +35,8 @@
 <!-- Projects -->
 <h2 align="center">Projects</h2>
 
+<div align="center">
+
 <table align="center">
   <tr>
     <td rowspan="3" align="center" valign="middle">
@@ -52,7 +54,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="110" height="28" valign="middle"><strong>Tech&nbsp;Stack</strong></td>
+    <td align="center" width="110" height="28" valign="middle"><strong>Tech Stack</strong></td>
     <td align="center" width="260" height="28" valign="middle">FastAPI · AWS · Terraform</td>
   </tr>
   <tr>
@@ -71,17 +73,19 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="110" height="28" valign="middle"><strong>Tech&nbsp;Stack</strong></td>
+    <td align="center" width="110" height="28" valign="middle"><strong>Tech Stack</strong></td>
     <td align="center" width="260" height="28" valign="middle">Go · Kubernetes</td>
   </tr>
 </table>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 680px)" srcset="./assets/macos/rings-mobile.svg">
-    <img src="./assets/macos/rings.svg" width="840" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
+    <source media="(max-width: 570px)" srcset="./assets/macos/rings-mobile.svg">
+    <img src="./assets/macos/rings.svg" width="598" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
   </picture>
 </p>
+
+</div>
 
 <br><br>
 
