@@ -81,7 +81,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 570px)" srcset="./assets/macos/rings-mobile.svg">
-    <img src="./assets/macos/rings.svg" width="552" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
+    <img src="./assets/macos/rings.svg" width="552" alt="@kang0225 · Public repositories · 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
   </picture>
 </p>
 
