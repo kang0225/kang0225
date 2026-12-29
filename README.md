@@ -109,6 +109,13 @@
 <h2 align="center">Activity</h2>
 
 <p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/macos/rings-mobile.svg">
+    <img src="./assets/macos/rings.svg" width="840" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
+  </picture>
+</p>
+
+<p align="center">
   <a href="https://github.com/kang0225">
     <img src="https://github-readme-insight-terminal-asci.vercel.app/svg?user=kang0225&theme=mac" width="100%" alt="kang0225's GitHub Contribution Graph" />
   </a>
