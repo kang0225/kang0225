@@ -115,12 +115,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/kang0225">
-    <img src="https://github-readme-insight-terminal-asci.vercel.app/svg?user=kang0225&theme=mac" width="100%" alt="kang0225's GitHub Contribution Graph" />
-  </a>
-</p>
-
 <br/>
 
 <!-- Contribution -->
