@@ -21,32 +21,28 @@
 <text x="309" y="18.9" font-size="13" fill="#ececf0" font-weight="620" text-anchor="middle" letter-spacing="-0.35" opacity="1" >GitHub Activity</text>
 <g transform="translate(105 128.5) scale(0.555)">
 {{rings}}
-<path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" fill="#f4f4f5" stroke="none" stroke-width="1" opacity="0.96" transform="translate(-12 -12) scale(1.00000)"/>
+<path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943" fill="#f4f4f5" stroke="none" stroke-width="1" opacity="0.96" transform="translate(-24 -24) scale(2.00000)"/>
 </g>
-<text x="280" y="55" font-size="12.7" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Activity</text>
-<text x="402" y="55" font-size="12.7" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Total</text>
-<text x="517" y="55" font-size="12.7" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Active months</text>
-<g opacity="1" transform="translate(210 73) scale(0.66667)" style="color:#ff356b" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.6 12H7m10 0h5.4"/><circle cx="12" cy="12" r="5.3"/></g>
-<text x="280" y="86" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >Commits</text>
-<text x="402" y="87" font-size="18" fill="#ff356b" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{commits}}</text>
-<text x="517" y="86.0" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{commits_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
-<path d="M210 96.5L574 96.5" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
-<g opacity="1" transform="translate(210 103.5) scale(0.66667)" style="color:#c3ff08" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7v10M19 17V9a4.5 4.5 0 0 0-4.5-4.5H12M15 1.5l-3 3 3 3"/><circle cx="5.5" cy="4.5" r="2.6"/><circle cx="5.5" cy="19.5" r="2.6"/><circle cx="19" cy="19.5" r="2.6"/></g>
-<text x="280" y="116.5" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >Pull requests</text>
-<text x="402" y="117.5" font-size="18" fill="#c3ff08" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{prs}}</text>
-<text x="517" y="116.5" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{prs_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
-<path d="M210 127.0L574 127.0" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
-<g opacity="1" transform="translate(210 134) scale(0.66667)" style="color:#38f5ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/></g>
-<text x="280" y="147" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >Issues</text>
-<text x="402" y="148" font-size="18" fill="#38f5ff" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{issues}}</text>
-<text x="517" y="147.0" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{issues_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
-<path d="M210 157.5L574 157.5" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
-<g opacity="1" transform="translate(210 164.5) scale(0.66667)" style="color:#c0a0ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 3.5h15A2.5 2.5 0 0 1 22 6v9a2.5 2.5 0 0 1-2.5 2.5h-9L5 21.2v-3.7h-.5A2.5 2.5 0 0 1 2 15V6a2.5 2.5 0 0 1 2.5-2.5Z"/><path d="m8 10.5 2.6 2.6L16 7.8"/></g>
-<text x="280" y="177.5" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="middle" letter-spacing="-0.27" opacity="1" >PR reviews</text>
-<text x="402" y="178.5" font-size="18" fill="#c0a0ff" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{reviews}}</text>
-<text x="517" y="177.5" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{reviews_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
-<g opacity="1" transform="translate(270 196) scale(0.66667)" style="color:#bd97ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M6 7c0 6 5.2 9.5 10 9.5"/><circle cx="6" cy="4.7" r="2.6"/><circle cx="6" cy="19.3" r="2.6"/><circle cx="18.5" cy="16.5" r="2.6"/></g>
-<text x="402.0" y="208.5" fill="#c8c8ce" font-size="13" font-weight="520" text-anchor="middle">{{merged}} of {{prs}} PRs merged<tspan dx="12" fill="#c8aaff" font-size="14" font-weight="660">{{merged_rate}}</tspan></text>
+<text x="238" y="58" font-size="12.7" fill="#acaeb8" font-weight="530" text-anchor="start" letter-spacing="-0.14" opacity="1" >Activity</text>
+<text x="398" y="58" font-size="12.7" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Total</text>
+<text x="515" y="58" font-size="12.7" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Active, last 12 mo</text>
+<g opacity="1" transform="translate(210 80) scale(0.66667)" style="color:#ff356b" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.6 12H7m10 0h5.4"/><circle cx="12" cy="12" r="5.3"/></g>
+<text x="238" y="93" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="start" letter-spacing="-0.27" opacity="1" >Commits</text>
+<text x="398" y="94" font-size="18" fill="#ff356b" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{commits}}</text>
+<text x="515" y="93" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{commits_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<path d="M210 106L574 106" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
+<g opacity="1" transform="translate(210 116) scale(0.66667)" style="color:#c3ff08" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7v10M19 17V9a4.5 4.5 0 0 0-4.5-4.5H12M15 1.5l-3 3 3 3"/><circle cx="5.5" cy="4.5" r="2.6"/><circle cx="5.5" cy="19.5" r="2.6"/><circle cx="19" cy="19.5" r="2.6"/></g>
+<text x="238" y="129" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="start" letter-spacing="-0.27" opacity="1" >Pull requests</text>
+<text x="398" y="130" font-size="18" fill="#c3ff08" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{prs}}</text>
+<text x="515" y="129" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{prs_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<path d="M210 142L574 142" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
+<g opacity="1" transform="translate(210 152) scale(0.66667)" style="color:#38f5ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><circle cx="12" cy="12" r="3.1" fill="currentColor" stroke="none"/></g>
+<text x="238" y="165" font-size="15" fill="#f7f7fa" font-weight="530" text-anchor="start" letter-spacing="-0.27" opacity="1" >Issues</text>
+<text x="398" y="166" font-size="18" fill="#38f5ff" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{issues}}</text>
+<text x="515" y="165" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">{{issues_months}}<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
+<path d="M210 178L574 178" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
+<g opacity="1" transform="translate(210 194.5) scale(0.66667)" style="color:#bd97ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M6 7c0 6 5.2 9.5 10 9.5"/><circle cx="6" cy="4.7" r="2.6"/><circle cx="6" cy="19.3" r="2.6"/><circle cx="18.5" cy="16.5" r="2.6"/></g>
+<text x="238" y="207" fill="#c8c8ce" font-size="13" font-weight="520" text-anchor="start">Merged in <tspan fill="#c8aaff" font-weight="620">NVIDIA, Tekton, MCP Gateway</tspan></text>
 </g>
 <rect x="0.8" y="0.8" width="596.4" height="226.4" rx="13.2" fill="none" opacity="1" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.16"/>
 </svg>
