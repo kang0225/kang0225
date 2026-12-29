@@ -1,8 +1,8 @@
 """Render the profile's GitHub Activity card with current numbers.
 
 Counts activity in public repositories only:
-  * totals cover the last 365 days
-  * active months cover the last 12 calendar months, including this one
+  * totals cover all time
+  * rings and active months cover the last 12 calendar months, including this one
 
 Nothing is written unless every number was read, so a failed run leaves the
 published card as it was. Uses the Python standard library only.
@@ -37,7 +37,7 @@ RINGS = (
 # The overlapping tip of a closed ring. Rings not listed use their last stop.
 TIP_COLORS = {"commits": "#ff3a80"}
 
-TOTAL_FIELDS = {
+CONTRIBUTION_FIELDS = {
     "commits": "totalCommitContributions",
     "prs": "totalPullRequestContributions",
     "issues": "totalIssueContributions",
@@ -84,46 +84,38 @@ def month_starts(now):
     ]
 
 
-def fetch_stats(now):
-    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
-    year = f'from: "{(today - timedelta(days=364)).isoformat()}", to: "{now.isoformat()}"'
-    totals = " ".join(TOTAL_FIELDS.values())
-
-    starts = month_starts(now)
+def contributions(prefix, starts, now):
+    """Query parts for back-to-back periods, the last one ending now."""
     ends = [start - timedelta(seconds=1) for start in starts[1:]] + [now]
-    months = "\n".join(
-        f'm{i}: contributionsCollection(from: "{start.isoformat()}", to: "{end.isoformat()}")'
-        f" {{ {totals} }}"
+    fields = " ".join(CONTRIBUTION_FIELDS.values())
+    return "\n".join(
+        f'{prefix}{i}: contributionsCollection(from: "{start.isoformat()}", to: "{end.isoformat()}")'
+        f" {{ {fields} }}"
         for i, (start, end) in enumerate(zip(starts, ends))
     )
+
+
+def fetch_stats(now):
+    # The built-in Actions token only sees public repositories.
     user = graphql(
-        f"query($login: String!) {{ user(login: $login) {{"
-        f" year: contributionsCollection({year}) {{ {totals} }}\n{months} }} }}"
+        "query($login: String!) { user(login: $login) { createdAt"
+        " merged: pullRequests(states: MERGED) { totalCount } } }"
     )
+    stats = {"merged": user["merged"]["totalCount"]}
 
-    stats = {key: user["year"][field] for key, field in TOTAL_FIELDS.items()}
-    for key, field in TOTAL_FIELDS.items():
-        stats[f"{key}_months"] = sum(user[f"m{i}"][field] > 0 for i in range(MONTHS))
+    # One contributions query spans at most a year, so add up the calendar years.
+    first_year = datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00")).year
+    years = [datetime(year, 1, 1, tzinfo=KST) for year in range(first_year, now.year + 1)]
+    months = month_starts(now)
+    periods = graphql(
+        "query($login: String!) { user(login: $login) {\n"
+        f"{contributions('y', years, now)}\n{contributions('m', months, now)} }} }}"
+    )
+    for key, field in CONTRIBUTION_FIELDS.items():
+        stats[key] = sum(periods[f"y{i}"][field] for i in range(len(years)))
+        stats[f"{key}_months"] = sum(periods[f"m{i}"][field] > 0 for i in range(MONTHS))
 
-    # Merged PRs have no total of their own, so count them page by page.
-    merged = seen = 0
-    after = "null"
-    while True:
-        page = graphql(
-            f"query($login: String!) {{ user(login: $login) {{ contributionsCollection({year}) {{"
-            f" pullRequestContributions(first: 100, after: {after}) {{"
-            " nodes { pullRequest { merged } } pageInfo { hasNextPage endCursor } } } } }"
-        )["contributionsCollection"]["pullRequestContributions"]
-        merged += sum(node["pullRequest"]["merged"] for node in page["nodes"])
-        seen += len(page["nodes"])
-        if not page["pageInfo"]["hasNextPage"]:
-            break
-        after = json.dumps(page["pageInfo"]["endCursor"])
-    if seen != stats["prs"]:
-        raise RuntimeError(f"read {seen} pull requests, expected {stats['prs']}")
-    stats["merged"] = merged
-
-    if not any(stats[key] for key in TOTAL_FIELDS):
+    if not any(stats[key] for key in CONTRIBUTION_FIELDS):
         raise RuntimeError("GitHub reported no activity at all")
     return stats
 
@@ -227,12 +219,12 @@ def render(template, prefix, stats):
         "ring_defs": "\n".join(defs),
         "rings": "\n".join(shapes),
         "summary": (
-            f"@{LOGIN} on GitHub, public repositories, last 12 months:"
+            f"@{LOGIN} on GitHub, public repositories, all time:"
             f" {text['commits']} commits, {text['prs']} pull requests ({text['merged']} merged),"
             f" {text['issues']} issues, {text['reviews']} PR reviews."
         ),
         "months_summary": (
-            f"Rings show active months. Commits {text['commits_months']}/{MONTHS},"
+            f"Rings show active months out of the last {MONTHS}. Commits {text['commits_months']}/{MONTHS},"
             f" PRs {text['prs_months']}/{MONTHS}, issues {text['issues_months']}/{MONTHS},"
             f" PR reviews {text['reviews_months']}/{MONTHS}."
         ),

@@ -81,7 +81,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 570px)" srcset="https://raw.githubusercontent.com/kang0225/kang0225/activity-card/rings-mobile.svg">
-    <img src="https://raw.githubusercontent.com/kang0225/kang0225/activity-card/rings.svg" width="552" alt="@kang0225 GitHub activity in public repositories: commits, pull requests, issues and PR reviews over the last 12 months">
+    <img src="https://raw.githubusercontent.com/kang0225/kang0225/activity-card/rings.svg" width="552" alt="@kang0225 GitHub activity in public repositories: commits, pull requests, issues and PR reviews">
   </picture>
 </p>
 
