@@ -95,8 +95,11 @@ def contributions(prefix, starts, now):
 
 def fetch_stats(now):
     # The built-in Actions token only sees public repositories.
-    user = graphql("query($login: String!) { user(login: $login) { createdAt } }")
-    stats = {}
+    user = graphql(
+        "query($login: String!) { user(login: $login) { createdAt"
+        " merged: pullRequests(states: MERGED) { totalCount } } }"
+    )
+    stats = {"merged": user["merged"]["totalCount"]}
 
     # One contributions query spans at most a year, so add up the calendar years.
     first_year = datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00")).year
@@ -207,14 +210,16 @@ def render(template, prefix, stats):
         shapes += ring_shapes
 
     text = {key: f"{value:,}" for key, value in stats.items()}
+    rate = 100 * stats["merged"] / stats["prs"] if stats["prs"] else 0
     values = {
         **text,
+        "merged_rate": f"{rate:.1f}%",
         "ring_defs": "\n".join(defs),
         "rings": "\n".join(shapes),
         "summary": (
             f"@{LOGIN} on GitHub, public repositories, all time:"
-            f" {text['commits']} commits, {text['prs']} pull requests, {text['issues']} issues."
-            " Merged in NVIDIA, Tekton, MCP Gateway."
+            f" {text['commits']} commits, {text['prs']} pull requests ({text['merged']} merged),"
+            f" {text['issues']} issues."
         ),
         "months_summary": (
             f"Rings show active months out of the last {MONTHS}. Commits {text['commits_months']}/{MONTHS},"
