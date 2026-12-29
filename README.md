@@ -80,8 +80,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 570px)" srcset="./assets/macos/rings-mobile.svg">
-    <img src="./assets/macos/rings.svg" width="552" alt="@kang0225 · Public repositories · 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
+    <source media="(max-width: 570px)" srcset="./assets/macos/rings-mobile.svg?v=2">
+    <img src="./assets/macos/rings.svg?v=2" width="552" alt="@kang0225 · Public repositories · 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
   </picture>
 </p>
 
