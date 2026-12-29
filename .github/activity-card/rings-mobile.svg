@@ -25,7 +25,7 @@
 </g>
 <text x="45" y="207" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="start" letter-spacing="-0.14" opacity="1" >Activity</text>
 <text x="186" y="207" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Total</text>
-<text x="287" y="207" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Active, last 12 mo</text>
+<text x="287" y="207" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Active months</text>
 <g opacity="1" transform="translate(17 227) scale(0.66667)" style="color:#ff356b" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.6 12H7m10 0h5.4"/><circle cx="12" cy="12" r="5.3"/></g>
 <text x="45" y="240" font-size="14.5" fill="#f7f7fa" font-weight="530" text-anchor="start" letter-spacing="-0.27" opacity="1" >Commits</text>
 <text x="186" y="241" font-size="17.5" fill="#ff356b" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >{{commits}}</text>
