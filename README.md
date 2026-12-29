@@ -76,6 +76,13 @@
   </tr>
 </table>
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/macos/rings-mobile.svg">
+    <img src="./assets/macos/rings.svg" width="840" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
+  </picture>
+</p>
+
 <br><br>
 
 <!-- Certifications -->
@@ -104,18 +111,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p><br><br>
-
-<!-- Activity -->
-<h2 align="center">Activity</h2>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 680px)" srcset="./assets/macos/rings-mobile.svg">
-    <img src="./assets/macos/rings.svg" width="840" alt="@kang0225 · Public repositories · Dec 31, 2025 – Dec 30, 2026. 372 commits, 165 pull requests (157 merged), 40 issues, 14 PR reviews.">
-  </picture>
-</p>
-
-<br/>
 
 <!-- Contribution -->
 <h2 align="center">Contribute</h2>
