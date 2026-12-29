@@ -1,0 +1,64 @@
+name: Activity card
+
+# Redraws the GitHub Activity card in the profile README once a day and keeps it
+# on the activity-card branch, so main only holds commits made by hand.
+
+on:
+  schedule:
+    - cron: "17 14 * * *" # 23:17 in Seoul
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/activity-card/**
+      - .github/workflows/activity-card.yml
+
+permissions: {}
+
+concurrency:
+  group: activity-card
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # push the activity-card branch
+    env:
+      BRANCH: activity-card
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Fails without writing anything if a number can't be read, so the last
+      # good card stays up.
+      - name: Render the card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity-card/render.py "$RUNNER_TEMP/card"
+
+      # One commit, replaced each time, so the branch doesn't grow.
+      - name: Publish the card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/card"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          git init -q -b "$BRANCH"
+          git add rings.svg rings-mobile.svg
+
+          published=$(git ls-remote "$url" "refs/heads/$BRANCH" | cut -f1)
+          if [ -n "$published" ]; then
+            git fetch -q --depth 1 "$url" "$published"
+            if git diff --cached --quiet FETCH_HEAD; then
+              echo "The card is already up to date."
+              exit 0
+            fi
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Update activity card"
+          gh auth setup-git
+          git push -q --force "$url" "$BRANCH"
