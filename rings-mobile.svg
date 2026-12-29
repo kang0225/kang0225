@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 362" width="360" height="362" role="img" aria-label="@kang0225 on GitHub, public repositories, all time: 466 commits, 171 pull requests, 40 issues. Merged in NVIDIA, Tekton, MCP Gateway." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',Helvetica,Arial,sans-serif" style="font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased">
-<title>@kang0225 on GitHub, public repositories, all time: 466 commits, 171 pull requests, 40 issues. Merged in NVIDIA, Tekton, MCP Gateway.</title><desc>Rings show active months out of the last 12. Commits 12/12, PRs 10/12, issues 7/12.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 362" width="360" height="362" role="img" aria-label="@kang0225 on GitHub, public repositories, all time: 465 commits, 171 pull requests (160 merged), 40 issues." font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',Helvetica,Arial,sans-serif" style="font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased">
+<title>@kang0225 on GitHub, public repositories, all time: 465 commits, 171 pull requests (160 merged), 40 issues.</title><desc>Rings show active months out of the last 12. Commits 12/12, PRs 10/12, issues 7/12.</desc>
 <defs>
 <clipPath id="rings-mobile-window"><rect x="0" y="0" width="360" height="362" rx="14"/></clipPath>
 <linearGradient id="rings-mobile-bg" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0.0000" stop-color="#141416" stop-opacity="1"/><stop offset="1.0000" stop-color="#0d0d0f" stop-opacity="1"/></linearGradient>
@@ -56,7 +56,7 @@
 <text x="287" y="207" font-size="13" fill="#acaeb8" font-weight="530" text-anchor="middle" letter-spacing="-0.14" opacity="1" >Active, last 12 mo</text>
 <g opacity="1" transform="translate(17 227) scale(0.66667)" style="color:#ff356b" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.6 12H7m10 0h5.4"/><circle cx="12" cy="12" r="5.3"/></g>
 <text x="45" y="240" font-size="14.5" fill="#f7f7fa" font-weight="530" text-anchor="start" letter-spacing="-0.27" opacity="1" >Commits</text>
-<text x="186" y="241" font-size="17.5" fill="#ff356b" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >466</text>
+<text x="186" y="241" font-size="17.5" fill="#ff356b" font-weight="665" text-anchor="middle" letter-spacing="-0.38" opacity="1" >465</text>
 <text x="287" y="240" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">12<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
 <path d="M17 252L343 252" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
 <g opacity="1" transform="translate(17 261) scale(0.66667)" style="color:#c3ff08" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 7v10M19 17V9a4.5 4.5 0 0 0-4.5-4.5H12M15 1.5l-3 3 3 3"/><circle cx="5.5" cy="4.5" r="2.6"/><circle cx="5.5" cy="19.5" r="2.6"/><circle cx="19" cy="19.5" r="2.6"/></g>
@@ -70,7 +70,7 @@
 <text x="287" y="308" font-size="15" text-anchor="middle" font-weight="600" fill="#f3f3f6">7<tspan fill="#a8a8b3" font-size="13.5" font-weight="450"> / 12</tspan></text>
 <path d="M17 320L343 320" fill="none" stroke="#fff" stroke-width="1" opacity="0.11" />
 <g opacity="1" transform="translate(17 330.5) scale(0.66667)" style="color:#bd97ff" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M6 7c0 6 5.2 9.5 10 9.5"/><circle cx="6" cy="4.7" r="2.6"/><circle cx="6" cy="19.3" r="2.6"/><circle cx="18.5" cy="16.5" r="2.6"/></g>
-<text x="45" y="343" fill="#c8c8ce" font-size="13" font-weight="520" text-anchor="start">Merged in <tspan fill="#c8aaff" font-weight="620">NVIDIA, Tekton, MCP Gateway</tspan></text>
+<text x="45" y="343" fill="#c8c8ce" font-size="13" font-weight="520" text-anchor="start">160 of 171 PRs merged<tspan dx="12" fill="#c8aaff" font-size="14" font-weight="660">93.6%</tspan></text>
 </g>
 <rect x="0.8" y="0.8" width="358.4" height="360.4" rx="13.2" fill="none" opacity="1" stroke="#ffffff" stroke-width="1.4" stroke-opacity="0.16"/>
 </svg>
