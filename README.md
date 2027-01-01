@@ -57,7 +57,7 @@
   <tr>
     <td rowspan="3" width="400" align="center" valign="middle">
       <a href="https://github.com/drainsim-project/kube-drainsim">
-        <img src="./assets/projects/kube-drainsim-dark.jpg" width="144" alt="kubectl drainsim" />
+        <img src="./assets/projects/drainsim-logo.jpg" width="144" alt="kubectl drainsim" />
       </a><br>
       <strong>Kubernetes Drain 진단 도구</strong>
     </td>
